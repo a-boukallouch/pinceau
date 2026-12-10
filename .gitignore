@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+images/*
+!images/.gitkeep
+resultats/*
+!resultats/.gitkeep
